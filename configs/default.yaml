@@ -1,0 +1,24 @@
+seed: 42
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  manifests: "data/manifests"
+  weights: "weights"
+  reports: "reports"
+
+image:
+  size: 224
+  mean: [0.485, 0.456, 0.406]
+  std:  [0.229, 0.224, 0.225]
+
+train:
+  batch_size: 32
+  epochs_baseline: 10
+  epochs_main: 15
+  lr_baseline: 1e-3
+  lr_main: 1e-4
+  num_workers: 2
+
+threshold:
+  target_sensitivity: 0.90
